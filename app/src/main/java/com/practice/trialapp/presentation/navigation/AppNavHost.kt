@@ -10,7 +10,6 @@ import com.practice.trialapp.presentation.Screen2
 import com.practice.trialapp.presentation.Screen3
 import com.practice.trialapp.presentation.Screen4
 
-
 @Composable
 fun AppNavHost(
     navController: NavHostController = rememberNavController()

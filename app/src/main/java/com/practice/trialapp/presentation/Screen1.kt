@@ -14,6 +14,7 @@ fun Screen1(onNavigateToScreen: () -> Unit){
         verticalArrangement = Arrangement.Center,
         horizontalAlignment = Alignment.CenterHorizontally
     ) {
+        Text("Screen 1")
         Button(onClick = onNavigateToScreen){
             Text("Next Screen")
         }
